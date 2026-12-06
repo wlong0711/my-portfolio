@@ -8,7 +8,7 @@ import About from "./components/About";
 
 function App() {
   return (
-    <div className="bg-[#0a0a12] min-h-screen text-white selection:bg-neon-blue selection:text-black">
+    <div className="min-h-screen text-slate-50 selection:bg-neon-blue selection:text-white relative">
       <Navbar />
       <Hero />
       <About />

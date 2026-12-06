@@ -1,64 +1,60 @@
 import { motion } from "framer-motion";
-import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
 
-export default function ProjectCard({ project, index }) {
+export default function ProjectCard({ project, index, onSelect }) {
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 50 }}
+    <motion.article
+      initial={{ opacity: 0, y: 30 }}
       whileInView={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.5, delay: index * 0.1 }} // Staggered animation
+      transition={{ duration: 0.45, delay: index * 0.08 }}
       viewport={{ once: true }}
-      className="group relative bg-glass backdrop-blur-lg border border-white/10 rounded-2xl overflow-hidden hover:border-neon-blue/50 transition-colors duration-300"
+      className="group relative bg-glass backdrop-blur-lg border border-white/10 rounded-2xl overflow-hidden hover:border-neon-blue/45 hover:shadow-[0_0_24px_rgba(168,85,247,0.12)] transition-all duration-300 flex flex-col"
     >
-      {/* 1. PROJECT IMAGE */}
-      <div className="relative h-48 overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a12] to-transparent z-10 opacity-60" />
-        <img 
-          src={project.image} 
-          alt={project.title} 
-          className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500" 
+      {/* Project Image */}
+      <div className="relative h-44 overflow-hidden border-b border-white/10">
+        <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a12] to-transparent z-10 opacity-65" />
+        <img
+          src={project.image}
+          alt={project.title}
+          className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
         />
       </div>
 
-      {/* 2. CONTENT */}
-      <div className="p-6 relative z-20">
-        <h3 className="text-2xl font-bold text-white mb-2 group-hover:text-neon-blue transition-colors">
+      {/* Content */}
+      <div className="p-6 flex-1 flex flex-col">
+        <h3 className="text-xl font-bold text-white mb-2 group-hover:text-neon-pink transition-colors">
           {project.title}
         </h3>
-        <p className="text-gray-400 text-sm mb-4 line-clamp-3">
+        <p className="text-slate-300 text-sm leading-relaxed mb-4 line-clamp-3 flex-1">
           {project.description}
         </p>
 
-        {/* 3. TECH STACK TAGS */}
-        <div className="flex flex-wrap gap-2 mb-6">
-          {project.tech.map((tech, i) => (
-            <span 
-              key={i} 
-              className="px-3 py-1 text-xs font-mono text-neon-pink bg-neon-pink/10 border border-neon-pink/20 rounded-full"
+        {/* Tech Stack Tags */}
+        <div className="flex flex-wrap gap-1.5 mb-5">
+          {project.tech.map((tech) => (
+            <span
+              key={tech}
+              className="px-2.5 py-1 text-xs font-mono text-neon-pink bg-white/5 border border-white/15 rounded-full"
             >
               {tech}
             </span>
           ))}
         </div>
 
-        {/* 4. ACTION BUTTONS */}
-        <div className="flex items-center gap-4">
-          {/* <a 
-            href={project.github} 
-            target="_blank" 
-            className="flex items-center gap-2 text-sm text-gray-300 hover:text-white transition-colors"
+        {/* Card Footer */}
+        <div className="pt-3 border-t border-white/10 flex items-center justify-between gap-3">
+          <button
+            type="button"
+            onClick={() => onSelect(project)}
+            className="text-xs font-semibold text-neon-pink hover:underline flex items-center gap-1.5 cursor-pointer"
           >
-            <FaGithub size={18} /> Code
-          </a> */}
-          {/* <a 
-            href={project.demo} 
-            target="_blank" 
-            className="flex items-center gap-2 text-sm text-neon-blue hover:text-white transition-colors"
-          >
-            <FaExternalLinkAlt size={16} /> Visit Project
-          </a> */}
+            <span>View Details</span>
+            <span aria-hidden="true">&rarr;</span>
+          </button>
+          <span className="text-xs font-mono text-slate-400">
+            {project.category}
+          </span>
         </div>
       </div>
-    </motion.div>
+    </motion.article>
   );
 }
