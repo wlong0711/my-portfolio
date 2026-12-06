@@ -13,8 +13,8 @@ export default function Projects() {
     },
     {
       title: "EasyCook",
-      description: "An AI-powered mobile app that recommends recipes by recognizing ingredients from photos. Integrated Gemini 1.5 Flash model and Spoonacular API.",
-      tech: ["Flutter", "Dart", "Firebase", "Gemini AI", "MVVM", "Spoonacular API"],
+      description: "AI-powered mobile recipe app built with MVVM architecture using Gemini 1.5 Flash to recognize ingredients from photo uploads. Integrated Spoonacular API and Firebase for recipe data, authentication, and cloud storage.",
+      tech: ["Flutter", "Dart", "Firebase", "Spoonacular API", "Gemini 1.5 Flash", "MVVM", "Agile"],
       image: easyCookImg, // Placeholder: Cooking
     //   github: "#",
     //   demo: "#"

@@ -51,9 +51,10 @@ export default function Hero() {
             </h3>
 
             <p className="text-gray-400 text-lg max-w-2xl leading-relaxed mb-8">
-              Fresh Computer Science (Software Engineering) graduate from Universiti Teknologi Malaysia with hands-on experience 
-              in web and mobile app development. Passionate about building practical, user-focused solutions and continuously 
-              learning new technologies to grow as a software engineer.
+              First Class Honours in Software Engineering (CGPA 3.75) from Universiti Teknologi Malaysia. Hands-on experience
+              maintaining and enhancing accounting systems across Windows and Blazor web applications. Experienced in C#/.NET,
+              SQL Server, financial reporting, and AI-assisted database troubleshooting using MSSQL MCP to investigate data
+              discrepancies and identify potential root causes.
             </p>
 
             {/* CTA BUTTONS */}

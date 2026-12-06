@@ -1,26 +1,36 @@
 import { motion } from "framer-motion";
-import { FaCode, FaLayerGroup, FaTools, FaProjectDiagram } from "react-icons/fa";
+import { FaCode, FaLayerGroup, FaDatabase, FaChartBar, FaTools, FaProjectDiagram } from "react-icons/fa";
 
 const skillCategories = [
   {
-    title: "Languages",
+    title: "Programming Languages",
     icon: <FaCode className="text-neon-blue" />,
-    skills: ["Java", "JavaScript", "SQL", "HTML", "CSS", "PHP", "C++", "Dart"],
+    skills: ["C#", "SQL", "JavaScript", "HTML", "CSS", "Java", "Dart", "C++"],
   },
   {
-    title: "Frameworks & Libraries",
+    title: "Frameworks & Technologies",
     icon: <FaLayerGroup className="text-neon-pink" />,
-    skills: ["Spring MVC", "React.js", "Node.js", "Express.js", "Tailwind CSS", "Vue", "Flutter"],
+    skills: [".NET", "Blazor", "Razor", "Entity Framework Core", "DevExpress", "React", "Vue.js", "Node.js", "Express.js", "Flutter", "Bootstrap", "Tailwind CSS"],
   },
   {
-    title: "Tools & Platforms",
+    title: "Databases",
+    icon: <FaDatabase className="text-neon-blue" />,
+    skills: ["Microsoft SQL Server", "SSMS", "MongoDB", "Firebase"],
+  },
+  {
+    title: "Reporting",
+    icon: <FaChartBar className="text-neon-pink" />,
+    skills: ["Crystal Reports", "DevExpress XtraReports"],
+  },
+  {
+    title: "Tools",
     icon: <FaTools className="text-neon-blue" />,
-    skills: ["Git", "GitHub", "Firebase", "MongoDB", "Postman", "JIRA", "VS Code", "Figma", "XAMPP", "MySQL", "Microsoft Office", "Visual Studio Code"],
+    skills: ["Visual Studio", "Visual Studio Code", "Git", "GitHub", "Postman", "Jira", "Figma"],
   },
   {
-    title: "Methodologies & Architecture",
+    title: "Architecture & Methodologies",
     icon: <FaProjectDiagram className="text-neon-pink" />,
-    skills: ["RESTful APIs", "MVC", "Agile/Scrum", "MVVM", "Waterfall"],
+    skills: ["REST APIs", "MVC", "MVVM", "Agile", "Scrum"],
   },
 ];
 

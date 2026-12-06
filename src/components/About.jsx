@@ -32,9 +32,9 @@ export default function About() {
             
             <div className="space-y-4">
               <div>
-                <h4 className="text-xl text-gray-200 font-semibold">Bachelor of Computer Science (Software Engineering)</h4>
-                <p className="text-neon-pink text-sm">Universiti Teknologi Malaysia (2021 - 2025)</p>
-                <p className="text-gray-400 mt-2">First Class Honors | <span className="text-white font-bold">CGPA: 3.75</span></p>
+                <h4 className="text-xl text-gray-200 font-semibold">Bachelor of Computer Science (Software Engineering) with Honours</h4>
+                <p className="text-neon-pink text-sm">Universiti Teknologi Malaysia (Oct 2021 - Nov 2025)</p>
+                <p className="text-gray-400 mt-2">First Class Honours | <span className="text-white font-bold">CGPA: 3.75</span></p>
               </div>
               <div className="border-t border-white/10 pt-4">
                 <h4 className="text-lg text-gray-200 font-semibold">Foundation in Physical Science</h4>
@@ -59,6 +59,18 @@ export default function About() {
             </div>
             
             <div className="relative border-l border-white/20 pl-6 ml-2 space-y-8">
+              <div className="relative">
+                <span className="absolute -left-[31px] top-1 w-4 h-4 bg-neon-pink rounded-full shadow-[0_0_10px_var(--color-neon-pink)]"></span>
+                <h4 className="text-xl text-gray-200 font-semibold">Junior Software Engineer</h4>
+                <p className="text-neon-blue text-sm mb-2">Wincom IT Solutions Sdn Bhd | Mar 2026 - Present</p>
+                <ul className="list-disc list-outside text-gray-400 text-sm space-y-1 ml-4">
+                  <li>Maintain and enhance Windows-based accounting applications using C#/.NET, SQL Server, Crystal Reports.</li>
+                  <li>Develop and troubleshoot Blazor Web accounting features using C#/.NET, Entity Framework Core, SQL Server, and DevExpress.</li>
+                  <li>Modify SQL queries, views and stored procedures; troubleshoot data discrepancies across AR, AP, GL, and Cash Book modules.</li>
+                  <li>Customize financial reports using Crystal Reports and DevExpress XtraReports to meet business requirements.</li>
+                  <li>Leverage AI and MSSQL MCP for database investigation and root-cause analysis; optimize SQL query performance from approximately 90 seconds to 3 seconds through indexing.</li>
+                </ul>
+              </div>
               <div className="relative">
                 <span className="absolute -left-[31px] top-1 w-4 h-4 bg-neon-pink rounded-full shadow-[0_0_10px_var(--color-neon-pink)]"></span>
                 <h4 className="text-xl text-gray-200 font-semibold">Industrial Trainee (Internship)</h4>
